@@ -35,8 +35,6 @@ My goal is to become an **AI engineer**: understand how models work, build appli
 | **IBDE · Intelligent Business Decision Engine** | A FastAPI application connecting CSV upload, preprocessing, ML workflows, visualizations, and a browser dashboard | [Source & architecture](https://github.com/krishna-ai-cpp/IBDE-Intelligent---Business--Decision--Engine-) |
 | **Decision Intelligence Platform** | A Flask/MySQL application that guides a dataset through preparation, model comparison, decision-support views, and reporting | [Source & setup](https://github.com/krishna-ai-cpp/Decision-Intelligence-Platform) |
 | **PerceptionMetrics** | Evaluation toolkit unifying object detection & segmentation metrics across sensor modalities, frameworks, and datasets | [Source](https://github.com/krishna-ai-cpp/PerceptionMetrics) |
-| **Automation Lab** | RAG study-assistant and n8n chatbot-memory experiments | [Source](https://github.com/krishna-ai-cpp/automation-lab) |
-| **AI Chat** | Full-stack AI chat application (backend + frontend) | [Source](https://github.com/krishna-ai-cpp/ai-chat) |
 
 IBDE and Decision Intelligence Platform are separate projects: the first uses FastAPI and local model artifacts; the second uses Flask, account sessions, and MySQL records.
 
